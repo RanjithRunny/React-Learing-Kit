@@ -1,0 +1,26 @@
+h1 {
+  text-align: center;
+  color: #333;
+}
+.react-hooks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  th,
+  td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+}
+.react-hooks-table th {
+  background-color: #007bff;
+  color: white;
+}
+.react-hooks-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.react-hooks-table tr:hover {
+  background-color: #e0e7ff;
+}
